@@ -5,7 +5,7 @@ This api allows you to access the computers functions. It's available in global 
 ### Params
 None
 ### Returns
-Event - one event from the event queue
+[Event](https://github.com/JanHolger/MCComputer/wiki/Event) - one event from the event queue
 
 ## BIOS.dispatch
 ### Params
@@ -36,13 +36,13 @@ number - unix timestamp in seconds
 ### Params
 number - unix timestamp
 ### Returns
-DateAPI - the date api for the given time
+[Date](https://github.com/JanHolger/MCComputer/wiki/Date) - the date api for the given time
 
 ## BIOS.getPlayer
 ### Params
 string - uuid
 ### Returns
-PlayerAPI - the player api for the given uuid
+[Player](https://github.com/JanHolger/MCComputer/wiki/Player) - the player api for the given uuid
 
 ## BIOS.getComponents
 ### Params
