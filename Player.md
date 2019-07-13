@@ -2,8 +2,8 @@
 This object represents a player.
 
 ## Properties
-uuid - the uuid of the player  
-name - the players username
+_uuid_ - the uuid of the player  
+_name_ - the players username
 
 ## Methods
 ### sendMessage(message)
