@@ -1,4 +1,4 @@
-# DateAPI
+# Date
 This object represents a certain date. You can get it using the [BIOS API](https://github.com/JanHolger/MCComputer/wiki/BIOS-API).
 
 ## Methods
