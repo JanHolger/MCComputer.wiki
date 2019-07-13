@@ -9,9 +9,11 @@ _MCComputer is still in development so this wiki might not be always up-to-date 
 4. Restart your server
 
 ## JS API's
-- BIOS
-  * Player
-- Components
+- [BIOS](https://github.com/JanHolger/MCComputer/wiki/BIOS-API)
+  * [Player](https://github.com/JanHolger/MCComputer/wiki/Player)
+  * [Date](https://github.com/JanHolger/MCComputer/wiki/Date)
+  * [Event](https://github.com/JanHolger/MCComputer/wiki/Event)
+- [Components](https://github.com/JanHolger/MCComputer/wiki/Component)
   * GPU
     * Screen
     * GL
